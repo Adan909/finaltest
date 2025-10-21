@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\C#\\last test\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5AC1BDE9-86D3-4FEB-8FA4-789C3C586058}|last test\\last test.csproj|c:\\users\\admin\\documents\\c#\\last test\\last test\\dao\\funciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1BDE9-86D3-4FEB-8FA4-789C3C586058}|last test\\last test.csproj|solutionrelative:last test\\dao\\funciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1BDE9-86D3-4FEB-8FA4-789C3C586058}|last test\\last test.csproj|c:\\users\\admin\\documents\\c#\\last test\\last test\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1BDE9-86D3-4FEB-8FA4-789C3C586058}|last test\\last test.csproj|solutionrelative:last test\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5AC1BDE9-86D3-4FEB-8FA4-789C3C586058}|last test\\last test.csproj|c:\\users\\admin\\documents\\c#\\last test\\last test\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5AC1BDE9-86D3-4FEB-8FA4-789C3C586058}|last test\\last test.csproj|solutionrelative:last test\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
@@ -19,6 +27,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Funciones.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\C#\\last test\\last test\\DAO\\Funciones.cs",
+              "RelativeDocumentMoniker": "last test\\DAO\\Funciones.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\C#\\last test\\last test\\DAO\\Funciones.cs",
+              "RelativeToolTip": "last test\\DAO\\Funciones.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:58:03.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\C#\\last test\\last test\\Form1.cs",
+              "RelativeDocumentMoniker": "last test\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\C#\\last test\\last test\\Form1.cs",
+              "RelativeToolTip": "last test\\Form1.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:55:01.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Form1.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Admin\\Documents\\C#\\last test\\last test\\Form1.cs",
               "RelativeDocumentMoniker": "last test\\Form1.cs",

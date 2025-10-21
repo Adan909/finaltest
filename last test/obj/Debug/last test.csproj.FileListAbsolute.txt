@@ -1,0 +1,11 @@
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last test.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last_test.Form1.resources
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last_test.Properties.Resources.resources
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last test.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last test.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\C#\last test\last test\bin\Debug\last test.exe.config
+C:\Users\Admin\Documents\C#\last test\last test\bin\Debug\last test.exe
+C:\Users\Admin\Documents\C#\last test\last test\bin\Debug\last test.pdb
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last test.exe
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last test.pdb
+C:\Users\Admin\Documents\C#\last test\last test\obj\Debug\last test.exe.config
